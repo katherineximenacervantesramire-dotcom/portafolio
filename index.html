@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Katherine Cervantes | Ingeniería en Sistemas Computacionales</title>
+<meta name="description" content="Portafolio de Katherine Ximena Cervantes Ramírez, estudiante de Ingeniería en Sistemas Computacionales en el ITESI. Desarrollo web, redes y sistemas.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/styles.css">
+<script src="js/main.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#proyectos">Saltar al contenido</a>
+<header class="top">
+  <a class="logo" href="#inicio" aria-label="Inicio">KC</a>
+  <nav aria-label="Principal">
+    <a href="#proyectos">Proyectos</a><a href="#habilidades">Habilidades</a><a href="#trayectoria">Trayectoria</a><a href="#contacto">Contacto</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero" id="inicio">
+  <svg class="boton" viewBox="0 0 200 200" aria-hidden="true"><circle cx="100" cy="100" r="96" fill="#f2b138"/><circle cx="100" cy="100" r="84" fill="#2f5bea"/><circle cx="100" cy="100" r="66" fill="none" stroke="#1e1b2e" stroke-opacity=".35" stroke-width="6"/><g fill="#1e1b2e"><circle cx="78" cy="78" r="10"/><circle cx="122" cy="78" r="10"/><circle cx="78" cy="122" r="10"/><circle cx="122" cy="122" r="10"/></g></svg>
+  <div class="hero-in">
+    <p class="role">Ingeniería en Sistemas Computacionales</p>
+    <h1>Katherine Ximena<br>Cervantes Ramírez</h1>
+    <p class="value">Convierto ideas en sistemas funcionales. Programo en Python y JavaScript, y trabajo con web, redes y microcontroladores.</p>
+    <div class="cta">
+      <a class="btn primary" href="docs/CV-Katherine-Cervantes.pdf" download>Descargar CV (PDF)</a>
+      <a class="btn" href="https://github.com/katherineximenacervantesramire-dotcom" target="_blank" rel="noopener">Ver GitHub</a>
+      <a class="btn" href="#contacto">Contactarme</a>
+    </div>
+  </div>
+</section>
+
+<section id="proyectos" class="sec">
+  <h2>Proyectos</h2>
+  <p class="lead">Sistemas, juegos y herramientas que he programado. Abre el primero para ver cómo está construido.</p>
+  <div class="grid">
+    <article class="card feature">
+      <div class="shot"><span class="dots"></span><img src="assets/img/comandas.webp" alt="Pantalla del sistema de comandas con menú, pedido actual y total" width="800" height="500" loading="lazy"></div>
+      <h3>Sistema de comandas para restaurante</h3>
+      <p>Organiza los pedidos de un restaurante: toma el pedido por mesa, calcula el total y permite buscar y administrar las comandas.</p>
+      <ul class="tags"><li>Python</li><li>Tkinter</li><li>Interfaz de escritorio</li></ul>
+      <div class="links"><button class="btn small" data-open="modal-comandas">Ver detalle técnico</button><a href="https://github.com/katherineximenacervantesramire-dotcom/sistema-comandas" target="_blank" rel="noopener">Código</a></div>
+    </article>
+    <article class="card">
+      <div class="shot"><span class="dots"></span><img src="assets/img/laberinto.webp" alt="Juego Laberinto de Sombras ejecutándose en una Raspberry Pi" width="800" height="500" loading="lazy"></div>
+      <h3>Laberinto de Sombras</h3>
+      <p>Juego de plataformas con monedas y enemigos, programado y ejecutado en una Raspberry Pi desde escritorio remoto.</p>
+      <ul class="tags"><li>Python</li><li>Raspberry Pi</li><li>Thonny</li></ul>
+      <div class="links"><a href="https://github.com/katherineximenacervantesramire-dotcom/laberinto-de-sombras" target="_blank" rel="noopener">Código</a></div>
+    </article>
+    <article class="card">
+      <div class="shot"><span class="dots"></span><img src="assets/img/lava.webp" alt="Nivel 3 del juego Lluvia de Lava con vidas y tiempo" width="800" height="500" loading="lazy"></div>
+      <h3>Nivel 3: Lluvia de Lava</h3>
+      <p>Nivel de supervivencia donde el jugador esquiva lava con un sistema de vidas y un cronómetro en pantalla.</p>
+      <ul class="tags"><li>Python</li><li>Pygame</li></ul>
+      <div class="links"><a href="https://github.com/katherineximenacervantesramire-dotcom/lluvia-de-lava" target="_blank" rel="noopener">Código</a></div>
+    </article>
+    <article class="card">
+      <div class="shot"><span class="dots"></span><img src="assets/img/neuronal.webp" alt="Visualización de una red neuronal que clasifica perros y gatos" width="800" height="500" loading="lazy"></div>
+      <h3>Red neuronal: ¿perro o gato?</h3>
+      <p>Explica cómo una red neuronal decide: sube una foto y la animación muestra cada capa hasta llegar a la respuesta.</p>
+      <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Visión por IA</li></ul>
+      <div class="links"><a href="https://github.com/katherineximenacervantesramire-dotcom/red-neuronal" target="_blank" rel="noopener">Código</a></div>
+    </article>
+    <article class="card">
+      <div class="shot"><span class="dots"></span><img src="assets/img/scratch.webp" alt="Proyecto de Scratch con bloques de código y una casa de Hello Kitty" width="800" height="500" loading="lazy"></div>
+      <h3>Juego de caramelos en Scratch</h3>
+      <p>Mi primer acercamiento a la lógica de programación: puntos, cuenta regresiva, movimiento y fin de juego.</p>
+      <ul class="tags"><li>Scratch</li><li>Lógica de programación</li></ul>
+      <div class="links"><a href="https://github.com/katherineximenacervantesramire-dotcom/juego-scratch" target="_blank" rel="noopener">Código</a></div>
+    </article>
+    <article class="card wide">
+      <div class="shot"><span class="dots"></span><img src="assets/img/portafolio.webp" alt="Captura de este portafolio web" width="800" height="500" loading="lazy"></div>
+      <h3>Este portafolio</h3>
+      <p>Presenta mi trabajo a reclutadores con una página rápida, accesible y que se ve bien en celular, tableta y escritorio.</p>
+      <ul class="tags"><li>HTML semántico</li><li>CSS responsivo</li><li>JavaScript</li><li>GitHub Pages</li></ul>
+      <div class="links"><a href="https://github.com/katherineximenacervantesramire-dotcom/portafolio" target="_blank" rel="noopener">Código</a><a href="https://katherineximenacervantesramire-dotcom.github.io/portafolio/" target="_blank" rel="noopener">Demo</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="habilidades" class="sec alt">
+  <h2>Stack tecnológico</h2>
+  <div class="skills">
+    <article><h3>Lenguajes</h3><ul><li>Python</li><li>JavaScript</li><li>SQL</li></ul></article>
+    <article><h3>Desarrollo web</h3><ul><li>HTML5 semántico</li><li>CSS3 con Flexbox y Grid</li><li>Diseño responsivo</li></ul></article>
+    <article><h3>Bases de datos y análisis</h3><ul><li>Modelado relacional</li><li>SQL</li><li>Power BI</li></ul></article>
+    <article><h3>Hardware, IoT y redes</h3><ul><li>Raspberry Pi</li><li>Microcontroladores</li><li>SSH y SFTP</li><li>Servidor web</li></ul></article>
+    <article><h3>Herramientas</h3><ul><li>Git y GitHub</li><li>Visual Studio Code</li><li>Thonny</li><li>Pygame</li></ul></article>
+    <article><h3>Habilidades profesionales</h3><ul><li>Liderazgo de equipos</li><li>Comunicación y atención al cliente</li><li>Resolución de problemas</li></ul></article>
+  </div>
+</section>
+
+<section id="trayectoria" class="sec">
+  <h2>Trayectoria y formación</h2>
+  <ol class="timeline">
+    <li><h3>Ingeniería en Sistemas Computacionales</h3><p>ITESI, en curso. Todas las materias cursadas sin atraso.</p></li>
+    <li><h3>Ventas y atención al cliente</h3><p>Tienda de artículos para bebé. Ayudé a cada cliente a encontrar lo que buscaba y le propuse alternativas cuando algo no le convencía.</p></li>
+    <li><h3>Registro y despacho de pedidos</h3><p>Central de abastos. Mi primer trabajo, donde aprendí a trabajar rápido y con precisión.</p></li>
+    <li><h3>Certificaciones</h3>
+      <ul class="certs">
+        <li>Programador de microcontroladores, Capacítate para el empleo (Fundación Carlos Slim). 82 horas, calificación 9.57, noviembre 2026. <a href="docs/certificado-microcontroladores.pdf" target="_blank" rel="noopener">Ver certificado</a> o <a href="https://capacitateparaelempleo.org/verifica/143bb7d7-65bf-4ef1-bfe2-5d30ba5049c3/4bc2d5dd-85ff-47ff-9e58-516ef434fec7" target="_blank" rel="noopener">verificarlo</a></li>
+        <!-- TODO: agrega el enlace al PDF cuando encuentres el archivo -->
+        <li>Power BI</li>
+        <li>Bases de datos</li>
+      </ul></li>
+  </ol>
+</section>
+
+<section id="contacto" class="sec alt">
+  <h2>Contacto</h2>
+  <div class="contact">
+    <form id="form" novalidate>
+      <label for="nombre">Nombre</label>
+      <input id="nombre" name="nombre" autocomplete="name" required>
+      <span class="err" id="e-nombre" role="alert"></span>
+      <label for="correo">Correo</label>
+      <input id="correo" name="correo" type="email" autocomplete="email" required>
+      <span class="err" id="e-correo" role="alert"></span>
+      <label for="mensaje">Mensaje</label>
+      <textarea id="mensaje" name="mensaje" rows="5" required></textarea>
+      <span class="err" id="e-mensaje" role="alert"></span>
+      <button class="btn primary" type="submit">Enviar mensaje</button>
+      <p id="ok" role="status"></p>
+    </form>
+    <ul class="links-list">
+      <li><a href="https://github.com/katherineximenacervantesramire-dotcom" target="_blank" rel="noopener">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/TU-USUARIO" target="_blank" rel="noopener">LinkedIn</a></li>
+      <li><a href="mailto:katherineximenacr@gmail.com">katherineximenacr@gmail.com</a></li>
+    </ul>
+  </div>
+</section>
+</main>
+
+<dialog id="modal-comandas" aria-labelledby="mp-t">
+  <button class="close" data-close aria-label="Cerrar">Cerrar</button>
+  <h2 id="mp-t">Sistema de comandas para restaurante</h2>
+  <h3>Arquitectura</h3>
+  <p>Aplicación de escritorio en Python con una sola ventana dividida en cuatro zonas: datos del cliente y mesa, menú con tarjetas de producto, pedido actual con total y una barra de acciones. Describe aquí dónde guardas las comandas (archivo, base de datos o memoria).</p>
+  <h3>Retos técnicos superados</h3>
+  <p>Escribe aquí 2 o 3 retos reales, por ejemplo cómo actualizas el total al agregar o quitar productos, o cómo buscas una comanda por mesa.</p>
+  <h3>Resultados</h3>
+  <p>Menú de 7 productos y 7 acciones: vaciar pedido, registrar, ver, administrar, buscar comanda, buscar por mesa y resumen del restaurante. Agrega una métrica propia, como el tiempo para tomar un pedido.</p>
+</dialog>
+<footer><p>Katherine Ximena Cervantes Ramírez. ITESI.</p></footer>
+</body>
+</html>
